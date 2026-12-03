@@ -1,9 +1,14 @@
 # crypto-kit
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="crypto-kit — The shared crypto core: AES-256-GCM, PBKDF2 passphrase keys, sealed envelopes and one-time view, on Web Crypto." width="100%">
+</p>
+<!-- visual:end -->
+
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-2e7d32)](LICENSE)
 
 [![test](https://github.com/drsamonline/crypto-kit/actions/workflows/test.yml/badge.svg)](https://github.com/drsamonline/crypto-kit/actions/workflows/test.yml)
-
 
 **The shared crypto core for drsamonline apps.** One file, no dependencies,
 built on the Web Crypto API.
